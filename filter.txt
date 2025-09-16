@@ -1,6 +1,10 @@
 ! Ore no Adblock Filter
 ||du88.com^
 ||vu88.win^
+||vu88.net^
+||man88.top^
+||789club.sx^
+||hbet.net^
 ||tx88.com^
 ||9bet.net^
 ||xibet.com^
